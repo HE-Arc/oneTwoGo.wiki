@@ -13,4 +13,4 @@ CouldHave/NiceToHave:
 * Système de commentaires
 * Application ergonomique, ludique et responsive
 
-
+Created and edited by : Margueron Raphaël and Salomon Segan
