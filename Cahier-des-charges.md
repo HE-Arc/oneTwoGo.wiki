@@ -15,4 +15,5 @@ CouldHave/NiceToHave:
 
 
 
-> Created and edited by : Margueron Raphaël and Salomon Segan
+> Imaginé par : Mottier Fabien
+> Créé et édité par : Margueron Raphaël and Salomon Segan
