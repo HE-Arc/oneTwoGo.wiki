@@ -13,7 +13,6 @@ CouldHave/NiceToHave:
 * Système de commentaires
 * Application ergonomique, ludique et responsive
 
-
-
 > Imaginé par : Mottier Fabien
-> Créé et édité par : Margueron Raphaël and Salomon Segan
+
+> Créé et édité par : Margueron Raphaël et Salomon Segan
