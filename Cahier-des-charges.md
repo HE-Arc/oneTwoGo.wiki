@@ -6,7 +6,6 @@ L'application devra fournir:
 * un système pour créer des thèmes et des contraintes
 * Un système de channel par thème
 * un système de vote des différentes histoires écrites par les utilisateurs
-
 * des interfaces graphiques ludiques
 
 CouldHave/NiceToHave:
