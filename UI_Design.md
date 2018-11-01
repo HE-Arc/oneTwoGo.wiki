@@ -1,3 +1,5 @@
+# Charte graphique
+* [Lien vers la charte](styleguide)
 # Main Page UI
 ![mainpage](docs/sketches/exports/mainpage.svg)
 # Trending / Fresh
