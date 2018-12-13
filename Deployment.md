@@ -1,4 +1,4 @@
-# Installation du serveur
+# Installation du site sur un serveur Nginx
 Pour un déploiement avec Nginx (Engin-X), nous avons effectuer les étapes suivantes
 
 Si vous désirer déployer sur une autre machine le site, connecter vous à celle-ci (en SSH, par exemple)
@@ -44,6 +44,7 @@ composer update && composer install
 ```
 
 # Pour mettre à jour le site
+Normalement les étapes ci-dessous suffisent pour mettre le site à jour, sinon utiliser la procèdure ci-dessus
 ```console
 git stash
 git pull
