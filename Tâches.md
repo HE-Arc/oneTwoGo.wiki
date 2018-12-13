@@ -44,6 +44,3 @@
 
   - Administration/Modération
     * Suppression d'une histoire
-
-
-TODO : Répartition des tâches

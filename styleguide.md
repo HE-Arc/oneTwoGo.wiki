@@ -1,4 +1,10 @@
-# Colors
+# Theme bootstrap
+[Bootswatch Darkly](https://bootswatch.com/darkly/)
+
+Nous avons également utiliser quelques selectors CSS custom tout en essayant de garder une certaine homogénéité avec le thème bootstrap.
+
+# Old styleguide
+Ci-dessous l'ébauche d'une charte graphique, abandonnée car nous avons décidé d'utiliser un thème bootstrap.
 ## Main colors
 - dark grey : ```#272C38```
 	- background
