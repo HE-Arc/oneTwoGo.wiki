@@ -27,6 +27,9 @@ php artisan migrate:fresh --seed
 ```
 Confirmer de nouveau avec *yes*, pour la migration et le seeding
 
+Le seed va ajouter quelques thèmes et contraintes ainsi que quelques histoires.
+A noter que les histoires seedé n'ont pas de contraintes affecté ni de date de poste.
+
 Changer le proxy
 ```console
 sudo nano ~/www/oneTwoGo/app/Http/Middleware/TrustProxies.php
