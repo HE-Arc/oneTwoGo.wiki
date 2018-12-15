@@ -6,3 +6,4 @@ Welcome to the oneTwoGo wiki!
 * [Planification](https://github.com/HE-Arc/oneTwoGo/wiki/Planification)
 * [Model Database](https://github.com/HE-Arc/oneTwoGo/wiki/Model-Database)
 * [Déploiement](https://github.com/HE-Arc/oneTwoGo/wiki/Deployment)
+* [Utilisation](https://github.com/HE-Arc/oneTwoGo/wiki/Utilisation)
