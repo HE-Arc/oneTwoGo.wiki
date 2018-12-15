@@ -1,0 +1,276 @@
+\PassOptionsToPackage{unicode=true}{hyperref} % options for packages loaded elsewhere
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[ignorenonframetext,]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph:
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+\centering
+\begin{beamercolorbox}[sep=16pt,center]{part title}
+  \usebeamerfont{part title}\insertpart\par
+\end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+\centering
+\begin{beamercolorbox}[sep=12pt,center]{part title}
+  \usebeamerfont{section title}\insertsection\par
+\end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+\centering
+\begin{beamercolorbox}[sep=8pt,center]{part title}
+  \usebeamerfont{subsection title}\insertsubsection\par
+\end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{fixltx2e} % provides \textsubscript
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provides euro and other symbols
+\else % if luatex or xelatex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+\fi
+\usetheme[]{Warsaw}
+% use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+% use microtype if available
+\IfFileExists{microtype.sty}{%
+\usepackage[]{microtype}
+\UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\IfFileExists{parskip.sty}{%
+\usepackage{parskip}
+}{% else
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+}
+\usepackage{hyperref}
+\hypersetup{
+            pdfauthor={Margueron Raphaël; Mottier Fabien; Salomon Segan},
+            pdfborder={0 0 0},
+            breaklinks=true}
+\urlstyle{same}  % don't use monospace font for urls
+\newif\ifbibliography
+\usepackage{longtable,booktabs}
+\usepackage{caption}
+% These lines are needed to make table captions work with longtable:
+\makeatletter
+\def\fnum@table{\tablename~\thetable}
+\makeatother
+\setlength{\emergencystretch}{3em}  % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+
+% set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+
+
+\title{Présentation de OneTwoGo}
+\author{Margueron Raphaël \and Mottier Fabien \and Salomon Segan}
+\date{}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Les tris}
+\protect\hypertarget{les-tris}{}
+
+\begin{itemize}
+\tightlist
+\item
+  L'affichage des pages se fait par pagination
+\end{itemize}
+
+\begin{block}{Aléatoire}
+
+\begin{itemize}
+\tightlist
+\item
+  Affichage des histoires dans un ordre aléatoire.
+\item
+  Utilisation de Model::inRandomOrder(seed)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Ici toute la finesse réside dans le choix de la seed
+  \item
+    La ``graine'' est générée pour chaque session et utilise le hashcode
+    du token csrf de l'utilisateur
+  \end{itemize}
+\end{itemize}
+
+\end{block}
+
+\begin{block}{Nouveaux}
+
+\begin{itemize}
+\tightlist
+\item
+  Affichage des histoires dans l'ordre de création du plus récent au
+  plus ancien.
+\end{itemize}
+
+\end{block}
+
+\begin{block}{Top !}
+
+\begin{itemize}
+\tightlist
+\item
+  Affichage des histoires dans un ordre aléatoire.
+\item
+  Utilisation d'une fonction évaluant le nombre de ``like'', ``dislike''
+  et commentaires
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Chaque critère possède un poids
+  \item
+    Le poids est utilisé pour trier les histoires
+  \item
+    Du meilleur score au plus mauvais
+  \end{itemize}
+\end{itemize}
+
+\end{block}
+
+\begin{block}{Thèmes}
+
+\begin{itemize}
+\tightlist
+\item
+  Affichage de toutes les histoires pour un thème donné
+\end{itemize}
+
+\end{block}
+
+\begin{block}{Utilisateurs}
+
+\begin{itemize}
+\tightlist
+\item
+  Affichage de toutes les histoires pour un utilisateur donné
+\end{itemize}
+
+\end{block}
+
+\end{frame}
+
+\begin{frame}{Les histoires}
+\protect\hypertarget{les-histoires}{}
+
+\begin{itemize}
+\tightlist
+\item
+  Chaque histoire chargée vient s'afficher en dessous d'une autre de
+  manière dynamique
+\item
+  Chaque histoire est limitée par des contraintes
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Celles qu'elle doit posséder
+  \item
+    Celles qu'elle ne doit pas posséder
+  \end{itemize}
+\item
+  Possède un thème
+\item
+  Chargement par scroll ``infini''
+\item
+  Les histoires trop longues sont tronquées et un bouton pour l'étendre
+  apparait
+\item
+  Pour pouvoir interagir avec une histoire l'utilisateur doit être
+  authentifié
+\end{itemize}
+
+\begin{block}{Attributs des histoires}
+
+\begin{itemize}
+\tightlist
+\item
+  Chaque histoire possède un certain nombre de :
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Like
+  \item
+    Dislike
+  \item
+    Commentaire
+  \end{itemize}
+\item
+  Le nombre de chacun des attributs est affiché à côté de son icône
+\end{itemize}
+
+\end{block}
+
+\begin{block}{Like/Dislike}
+
+\begin{longtable}[]{@{}ccc@{}}
+\toprule
+Etat initial & Action & Résultat\tabularnewline
+\midrule
+\endhead
+rien & like & Like\tabularnewline
+rien & dislike & Dislike\tabularnewline
+like & like & rien\tabularnewline
+like & dislike & dislike\tabularnewline
+dislike & like & like\tabularnewline
+dislike & dislike & rien\tabularnewline
+\bottomrule
+\end{longtable}
+
+\end{block}
+
+\begin{block}{Les commentaires}
+
+\begin{itemize}
+\tightlist
+\item
+  Les commentaires sont affichables en cliquant sur l'icône
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Ils sont alors triés dans l'ordre du plus récent au plus ancien
+  \item
+    Affichage du nom de l'auteur, de la date et du texte du commentaire
+  \end{itemize}
+\end{itemize}
+
+\end{block}
+
+\end{frame}
+
+\end{document}
