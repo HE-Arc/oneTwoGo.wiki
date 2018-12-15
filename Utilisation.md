@@ -35,6 +35,8 @@ Admin peut en plus gérer les thèmes et les contraintes.
 4. Choisir un titre pour son histoire.
 5. Valider
 
+Il est possible d'obtenir de nouvelles les contraintes pour le thèmes actuel en cliquant sur l'icone des flèches qui se croisent. 
+
 ## Consulter une histoire
 
 Pour consulter des histoires, il faut choisir parmis les 4 flux d'histoires :
