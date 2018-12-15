@@ -4,7 +4,7 @@ Avec le seeder de base, il existe deux comptes
 
 N'importe quel utilisateur peut afficher les histoires.
 
-User est un utilisateur standard (status obtenu à la création de n'importe que compte), il peut ajouter des histoires, aimer des histoires (likes/dislikes) et poster des commentaires.
+User est un utilisateur standard (status obtenu à la création de n'importe quel compte), il peut ajouter des histoires, aimer des histoires (likes/dislikes) et poster des commentaires.
 
 Admin peut en plus gérer les thèmes et les contraintes.
 
