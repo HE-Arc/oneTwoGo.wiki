@@ -2,7 +2,11 @@ Avec le seeder de base, il existe deux comptes
 * Admin
 * User
 
-Admin peut gérer les thèmes et les contraintes et User est un utilisateur standard.
+N'importe quel utilisateur peut afficher les histoires.
+
+User est un utilisateur standard (status obtenu à la création de n'importe que compte), il peut ajouter des histoires, aimer des histoires (likes/dislikes) et poster des commentaires.
+
+Admin peut en plus gérer les thèmes et les contraintes.
 
 Pour se connecter :
 * Admin : email : admin@onetwogo.ch / pass : 123456
