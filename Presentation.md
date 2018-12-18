@@ -27,9 +27,12 @@ output:
 -   Récupération des nouvelles contraintes en AJAX
 
     -   Sauvegarde dans la session
-
+        -   "Permet de ne pas devoir faire confiance à l'utilisateur" -> Sécurité
         -   Du thème choisi
-        -   Des contraintes sélectionné aléatoirement
+        -   Des contraintes sélectionnées aléatoirement
+
+
+# Ajout d'histoires
 
 ## Validations
 
@@ -40,7 +43,8 @@ output:
 
 # Les tris
 
--   L'affichage des pages se fait par pagination
+-   L'affichage des pages se fait par pagination laravel
+-   Combiné avec un scroll infini
 
 # Les tris
 
@@ -48,8 +52,12 @@ output:
 
 -   Affichage des histoires dans un ordre aléatoire.
 -   Utilisation de Model::inRandomOrder(seed)
-    -   Ici toute la finesse réside dans le choix de la seed
-    -   La "graine" est générée pour chaque session et utilise le hashcode du token csrf de l'utilisateur
+    -   Étant donnée que de multiple appel asychrone (AJAX) devont être effectué
+    -   Toute la finesse réside dans le choix de la seed, pour ne pas avoir plusieurs fois les mêmes histoires.
+    -   Une seed est choisi uniquement à l'appel de la route "Affichage aléatoire"
+    -   Est transmise par la session pour qu'a l'appel de la route AJAX se soit toujours celle-ci qui est utilisé
+        <!-- - C'est plus comme ça
+        La "graine" est générée pour chaque session et utilise le hashcode du token csrf de l'utilisateur -->
 
 # Les tris
 
@@ -120,3 +128,5 @@ output:
 -   Les commentaires sont affichables en cliquant sur l'icône
     -   Ils sont alors triés dans l'ordre du plus récent au plus ancien
     -   Affichage du nom de l'auteur, de la date et du texte du commentaire
+
+# Conclusion
