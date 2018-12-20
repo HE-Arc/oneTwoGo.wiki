@@ -133,7 +133,7 @@ $score = (2 * $nbLikes)
 
 
 ## Thèmes et contraintes
-- Retlation N<-->N
+- Relation N<-->N
 - Activation
 
 
