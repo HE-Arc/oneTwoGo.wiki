@@ -14,7 +14,7 @@ Admin peut en plus gérer les thèmes et les contraintes.
 
 1. Cliquer sur le bouton connexion, en haut à droite.
 2. Saisir l'un des comptes ci-dessous
-    * Admin : email : admin@onetwogo.ch / pass : 123456
+    * **Admin : email : admin@onetwogo.ch / pass : 123456**
     * User : email : user@onetwogo.ch / pass : 123456
     * Ou un autre compte créer (voir ci-dessous)
 
