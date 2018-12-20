@@ -1,23 +1,22 @@
 # One Two GOooo !<!-- .element: id="title" -->
-Fabien Mottier, Segan Salomon, Raphaël Margueron
+Raphaël Margueron, Fabien Mottier, Segan Salomon
 
 20 décembre 2018
 
 
 # **Introduction**
-- Écriture d'histoires thématisées
+Écriture d'histoires thématisées
 
 
 # **Sommaire**
-- Introduction
-- Écriture
+- Rédaction
 - Histoire validée
 - Mode d'affichage
 - Administration
 - Amélioration
 
 
-# **Écriture**
+# **Rédaction**
 - Thème
 - Contraintes
 - Validation
@@ -111,7 +110,7 @@ $score = (2 * $nbLikes)
 # **Administration**
 - 3 types d'utilisateur:
     - Visiteur
-    - Inscrit
+    - Authentifié
     - Administrateur
 
 
@@ -121,7 +120,7 @@ $score = (2 * $nbLikes)
 - Visionnage du nombre de likes/dislikes
 
 
-## Inscrit
+## Authentifié
 - Écrire des histoires
 - Commenter
 - Liker / Disliker
@@ -144,3 +143,4 @@ $score = (2 * $nbLikes)
     - Modération
     - Utilisation de texte riche pour les histoires
     - Broullions
+
