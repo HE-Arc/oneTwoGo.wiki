@@ -109,7 +109,7 @@ $score = (2 * $nbLikes)
 
 
 # **Administration**
-- 3 rôles :
+- 3 types d'utilisateur:
     - Visiteur
     - Inscrit
     - Administrateur
