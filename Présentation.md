@@ -132,6 +132,11 @@ $score = (2 * $nbLikes)
 - Gérer les thèmes
 
 
+## Thèmes et contraintes
+- Liaison N<-->N
+- Activation
+
+
 # **Améliorations**
 - Vue.js
 - Fonctionnalités
