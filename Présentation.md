@@ -14,7 +14,7 @@ Fabien Mottier, Segan Salomon, Raphaël Margueron
 - Histoire validée
 - Mode d'affichage
 - Administration
-- Conclusion
+- Amélioration
 
 
 # **Écriture**
